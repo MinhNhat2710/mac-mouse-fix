@@ -565,7 +565,7 @@ final class LocalizationScreenshotClass: XCTestCase {
             /// Sidenote:
             ///     [Aug 2025] I tried to define `CapturedButtonsGuideMMF3_ScreenshotRemaps` as Swift by converting the plist to Swift source code via plutil, but plutil converted empty dict to empty array which made MMF crash.
         
-            let configURL = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask).first!.appending(path: "/com.nuebling.mac-mouse-fix/config.plist")
+            let configURL = FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask).first!.appending(path: "/com.minhnhat2710.mac-mouse-fix/config.plist")
             let remapsOverrideURL = URL(fileURLWithPath: currentFilePath().deletingLastPathComponent + "/CapturedButtonsGuideMMF3_ScreenshotRemaps.plist")
 
             let remaps = NSDictionary(contentsOf: remapsOverrideURL)!                                      /// Read
@@ -817,7 +817,7 @@ final class LocalizationScreenshotClass: XCTestCase {
             
             /// Remove app from launchd
             if (url == sharedf_helper_url()) {
-                sharedf_clt("launchctl remove com.nuebling.mac-mouse-fix.helper")
+                sharedf_clt("launchctl remove com.minhnhat2710.mac-mouse-fix.helper")
             }
         
             /// Kill the app if it's not managed by launchd
